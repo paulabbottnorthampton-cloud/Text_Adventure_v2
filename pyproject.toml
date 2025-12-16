@@ -7,6 +7,7 @@ name = "ta-engine"
 version = "0.1.0"
 description = "Text Adventure v2 - Game Engine MVP"
 requires-python = ">=3.12"
+dependencies = ["PyYAML>=6.0"]
 
 [tool.setuptools]
 package-dir = {"" = "src"}
