@@ -1,0 +1,11 @@
+pack_id: test_pack
+title: Test Pack
+author: Paul
+version: "1.0"
+release_status: draft
+
+modules:
+  - rooms.yaml
+  - objects.yaml
+  - interactions.yaml
+  - responses.yaml
